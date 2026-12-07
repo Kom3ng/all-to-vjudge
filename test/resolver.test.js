@@ -52,6 +52,10 @@ test('buildVJudgeUrl generates canonical URLs and normalizes trailing slashes', 
     buildVJudgeUrl('AtCoder', 'abc300_a', 'https://vjudge.net.cn/'),
     'https://vjudge.net.cn/problem/AtCoder-abc300_a'
   );
+  assert.equal(
+    buildVJudgeUrl('洛谷', 'P4779'),
+    'https://vjudge.net/problem/%E6%B4%9B%E8%B0%B7-P4779'
+  );
   assert.deepEqual(VJUDGE_MIRRORS, ['https://vjudge.net', 'https://vjudge.net.cn']);
 });
 
@@ -87,9 +91,12 @@ test('AtCoder rules', () => {
 });
 
 test('Luogu and RMJ smart routing', () => {
-  assert.equal(resolveVJudgeTarget('https://www.luogu.com.cn/problem/P1001')?.code, 'Luogu-P1001');
-  assert.equal(resolveVJudgeTarget('https://luogu.com.cn/problem/p1001')?.code, 'Luogu-P1001');
-  assert.equal(resolveVJudgeTarget('https://www.luogu.com/problem/B2002')?.code, 'Luogu-B2002');
+  const p4779 = resolveVJudgeTarget('https://www.luogu.com.cn/problem/P4779');
+  assert.equal(p4779?.code, '洛谷-P4779');
+  assert.equal(p4779?.url, 'https://vjudge.net/problem/%E6%B4%9B%E8%B0%B7-P4779');
+  assert.equal(resolveVJudgeTarget('https://www.luogu.com.cn/problem/P1001')?.code, '洛谷-P1001');
+  assert.equal(resolveVJudgeTarget('https://luogu.com.cn/problem/p1001')?.code, '洛谷-P1001');
+  assert.equal(resolveVJudgeTarget('https://www.luogu.com/problem/B2002')?.code, '洛谷-B2002');
   assert.equal(
     resolveVJudgeTarget('https://www.luogu.com.cn/problem/CF1900a')?.code,
     'CodeForces-1900A'

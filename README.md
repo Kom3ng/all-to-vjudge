@@ -32,7 +32,7 @@
 | **Codeforces** | `https://codeforces.com/problemset/problem/1900/A` | `CodeForces-1900A` |
 | **Codeforces Gym / SGU** | `https://codeforces.com/gym/102951/problem/A`<br>`https://codeforces.com/problemsets/acmsguru/problem/99999/101` | `Gym-102951A`<br>`SGU-101` |
 | **AtCoder** | `https://atcoder.jp/contests/abc300/tasks/abc300_a` | `AtCoder-abc300_a` |
-| **洛谷 (Luogu)** | `https://www.luogu.com.cn/problem/P1001`<br>`https://www.luogu.com.cn/problem/CF1900A`<br>`https://www.luogu.com.cn/problem/AT_abc300_a` | `Luogu-P1001`<br>`CodeForces-1900A`<br>`AtCoder-abc300_a` |
+| **洛谷 (Luogu)** | `https://www.luogu.com.cn/problem/P4779`<br>`https://www.luogu.com.cn/problem/CF1900A`<br>`https://www.luogu.com.cn/problem/AT_abc300_a` | `洛谷-P4779`<br>`CodeForces-1900A`<br>`AtCoder-abc300_a` |
 | **POJ** | `http://poj.org/problem?id=1000` | `POJ-1000` |
 | **HDU** | `http://acm.hdu.edu.cn/showproblem.php?pid=1001` | `HDU-1001` |
 | **ZOJ** | `http://acm.zju.edu.cn/onlinejudge/showProblem.do?problemCode=1001`<br>`https://zoj.pintia.cn/problem-sets/.../exam/problems/...` | `ZOJ-1001` |

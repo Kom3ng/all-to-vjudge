@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         All to VJudge - 各类 OJ 一键跳转 VJudge
 // @namespace    https://github.com/Ast3ng/all-to-vjudge
-// @version      1.0.0
+// @version      1.0.1
 // @description  支持 Codeforces、AtCoder、洛谷、POJ、HDU、ZOJ、UVA、SPOJ、QOJ、LOJ、UOJ、CSES、CodeChef、Timus、Kattis、Aizu、DMOJ、LightOJ、EOJ、OpenJudge、DarkBZOJ、TopCoder、51Nod、HackerRank、EOlymp、Yosupo 等 26 个 OJ 题目页一键跳转 VJudge 对应题目
 // @author       Ast3ng
 // @license      MIT
@@ -105,7 +105,7 @@
    */
   function buildVJudgeUrl(oj, problemId, baseUrl = 'https://vjudge.net') {
     const normalizedBase = (baseUrl || 'https://vjudge.net').replace(/\/+$/, '');
-    return `${normalizedBase}/problem/${oj}-${problemId}`;
+    return `${normalizedBase}/problem/${encodeURIComponent(oj)}-${encodeURIComponent(problemId)}`;
   }
 
   /**
@@ -208,7 +208,7 @@
         const rawId = m[1];
 
         if (/^(?:P|B)\d+$/i.test(rawId)) {
-          return { oj: 'Luogu', problemId: rawId.toUpperCase() };
+          return { oj: '洛谷', problemId: rawId.toUpperCase() };
         }
 
         const cfMatch = rawId.match(/^CF(\d+)([A-Za-z]\d*)$/i);
