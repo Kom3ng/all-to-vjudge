@@ -1,6 +1,8 @@
 // ==UserScript==
 // @name         All to VJudge - 各类 OJ 一键跳转 VJudge
-// @namespace    https://github.com/Ast3ng/all-to-vjudge
+// @namespace    https://github.com/Kom3ng/all-to-vjudge
+// @homepageURL  https://github.com/Kom3ng/all-to-vjudge
+// @supportURL   https://github.com/Kom3ng/all-to-vjudge/issues
 // @version      1.0.1
 // @description  支持 Codeforces、AtCoder、洛谷、POJ、HDU、ZOJ、UVA、SPOJ、QOJ、LOJ、UOJ、CSES、CodeChef、Timus、Kattis、Aizu、DMOJ、LightOJ、EOJ、OpenJudge、DarkBZOJ、TopCoder、51Nod、HackerRank、EOlymp、Yosupo 等 26 个 OJ 题目页一键跳转 VJudge 对应题目
 // @author       Ast3ng
